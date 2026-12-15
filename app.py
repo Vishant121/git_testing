@@ -1,6 +1,7 @@
 print("This is the python file ")
 print("This is another pyhton file ." )
 
+
 # master
 
 
@@ -14,4 +15,11 @@ print("This is another pyhton file ." )
 
 
 
-# error fix
+
+
+
+
+
+print("This is the side bar commit 1 ")
+print("Commit 2 ")
+
